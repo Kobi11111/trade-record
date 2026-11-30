@@ -1,0 +1,11 @@
+{
+ "date": "2026-11-30",
+ "slots": [
+  {
+   "n_picks": 3,
+   "published_at": "2026-11-30T14:35:04Z",
+   "sha256": "d25a50421a5fd10256ee881dac76c204ec73b10c0a4362a1d24cddb0ac5bd1fe",
+   "slot": "0635"
+  }
+ ]
+}

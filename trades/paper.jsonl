@@ -16,3 +16,4 @@
 {"book": "stock", "closed": "2026-12-01", "exit_reason": "stop", "key": "paper|4149", "opened": "2026-11-20", "r": -1.001, "recorded_at": "2026-12-01T22:00:16Z", "side": "put", "ticker": "PRIM"}
 {"book": "stock", "closed": "2026-12-01", "exit_reason": "stop", "key": "paper|4386", "opened": "2026-11-25", "r": -1.156, "recorded_at": "2026-12-01T22:00:16Z", "side": "put", "ticker": "PRIM"}
 {"book": "stock", "closed": "2026-12-03", "exit_reason": "target", "key": "paper|4656", "opened": "2026-12-02", "r": 1.393, "recorded_at": "2026-12-03T22:00:16Z", "side": "put", "ticker": "MDB"}
+{"book": "spread", "closed": "2026-12-07", "exit_reason": "profit50", "key": "paper|5092", "opened": "2026-12-07", "r": -5.34, "recorded_at": "2026-12-07T22:00:15Z", "side": "put", "ticker": "SPY"}

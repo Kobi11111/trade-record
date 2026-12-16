@@ -22,3 +22,4 @@
 {"book": "stock", "closed": "2026-12-10", "exit_reason": "stop", "key": "paper|4626", "opened": "2026-12-01", "r": -1.003, "recorded_at": "2026-12-10T22:00:11Z", "side": "long", "ticker": "EBAY"}
 {"book": "stock", "closed": "2026-12-14", "exit_reason": "stop", "key": "paper|2615", "opened": "2026-11-02", "r": -0.999, "recorded_at": "2026-12-14T22:00:13Z", "side": "long", "ticker": "GILD"}
 {"book": "stock", "closed": "2026-12-15", "exit_reason": "stop", "key": "paper|2974", "opened": "2026-11-04", "r": -1.002, "recorded_at": "2026-12-15T22:00:12Z", "side": "long", "ticker": "PSA"}
+{"book": "spread", "closed": "2026-12-16", "exit_reason": "profit50", "key": "paper|5560", "opened": "2026-12-16", "r": -1.387, "recorded_at": "2026-12-16T22:00:12Z", "side": "put", "ticker": "SPY"}

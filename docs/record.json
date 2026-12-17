@@ -1,7 +1,7 @@
 {
  "start": "2026-10-07",
  "label": "Paper / hypothetical results \u2013 not real trades. Not investment advice.",
- "updated": "2026-12-17T14:35:11Z",
+ "updated": "2026-12-17T20:10:12Z",
  "repo": "https://github.com/Kobi11111/trade-record",
  "raw": "https://raw.githubusercontent.com/Kobi11111/trade-record/main",
  "summary": {
@@ -124,6 +124,14 @@
   {
    "date": "2026-12-17",
    "slots": [
+    {
+     "slot": "1210",
+     "published_at": "2026-12-17T20:10:04Z",
+     "sha256": "a051070d8cfeb23f7865c8927c763b0bbd8f29c4a8544c5a8231ef057df59593",
+     "n_picks": 3,
+     "commit_sha": "046fa7b74f67549f05b71df24e18cb4f5cba9ed7",
+     "revealed": 0
+    },
     {
      "slot": "0635",
      "published_at": "2026-12-17T14:35:04Z",

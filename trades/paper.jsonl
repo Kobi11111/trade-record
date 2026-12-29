@@ -27,3 +27,4 @@
 {"book": "stock", "closed": "2026-12-21", "exit_reason": "stop", "key": "paper|5425", "opened": "2026-12-14", "r": -1.01, "recorded_at": "2026-12-21T22:00:11Z", "side": "put", "ticker": "DVN"}
 {"book": "call", "closed": "2026-12-28", "exit_reason": "dte21", "key": "paper|3646", "opened": "2026-11-12", "r": -1.42, "recorded_at": "2026-12-28T22:00:11Z", "side": "long", "ticker": "VTRS"}
 {"book": "stock", "closed": "2026-12-28", "exit_reason": "target", "key": "paper|5517", "opened": "2026-12-15", "r": 0.931, "recorded_at": "2026-12-28T22:00:11Z", "side": "put", "ticker": "WRBY"}
+{"book": "stock", "closed": "2026-12-29", "exit_reason": "target", "key": "paper|5488", "opened": "2026-12-15", "r": 1.171, "recorded_at": "2026-12-29T22:00:19Z", "side": "put", "ticker": "BLDR"}
